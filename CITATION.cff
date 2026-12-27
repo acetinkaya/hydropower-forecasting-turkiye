@@ -4,9 +4,9 @@ title: "Leakage-free hydropower potential forecasting and CMIP6 projections for 
 authors:
   - family-names: "Çetinkaya"
     given-names: "Ali"
-    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+    # orcid: "https://orcid.org/0000-0003-4535-3953"
 version: "1.0.0"
 date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/acetinkaya/hydropower-forecasting-turkiye"
-# doi: "10.5281/zenodo.XXXXXXX"   # fill in after the first Zenodo release
+# doi: "10.5281/zenodo.25678585"   # fill in after the first Zenodo release
