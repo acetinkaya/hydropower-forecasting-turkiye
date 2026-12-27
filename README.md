@@ -10,7 +10,7 @@ Archived version (all versions): [![DOI](https://zenodo.org/badge/DOI/10.5281/ze
 
 | Path | Description |
 |---|---|
-| `notebooks/hydropower_forecasting_turkiye.ipynb` | Single Google Colab notebook in three parts: (1) EPİAŞ real-time generation (2016-01 – 2026-11) and ERA5-Land monthly data, national monthly dataset, capacity factor from official TEİAŞ capacity and validation against TEİAŞ monthly reports; (2) leakage-free walk-forward benchmark of 25 models (statistical, ML, DL, Chronos-Bolt, TSK-ANFIS, VMD hybrids, median ensemble) for h = 1, 3, 6, 12, Diebold–Mariano and Friedman–Nemenyi tests, causal vs. leaky VMD experiment, SHAP and ablation; (3) bias-corrected CMIP6 projections to 2100 (6 GCMs, SSP2-4.5 and SSP5-8.5) with uncertainty partition. |
+| `notebooks/hydropower_forecasting_turkiye_v3_sonuc.ipynb` | Single Google Colab notebook in three parts: (1) EPİAŞ real-time generation (2016-01 – 2026-11) and ERA5-Land monthly data, national monthly dataset, capacity factor from official TEİAŞ capacity and validation against TEİAŞ monthly reports; (2) leakage-free walk-forward benchmark of 25 models (statistical, ML, DL, Chronos-Bolt, TSK-ANFIS, VMD hybrids, median ensemble) for h = 1, 3, 6, 12, Diebold–Mariano and Friedman–Nemenyi tests, causal vs. leaky VMD experiment, SHAP and ablation; (3) bias-corrected CMIP6 projections to 2100 (6 GCMs, SSP2-4.5 and SSP5-8.5) with uncertainty partition. |
 | `data/installed_capacity_hydro_teias.csv` | Year-end installed capacity of dam-type and run-of-river hydropower plants (TEİAŞ) and the annual effective capacity used in the capacity factor. 2026 = 2025 year-end value (assumption). |
 | `figures_scripts/` | Scripts that redraw the English 300-dpi manuscript figures from the tabulated results. |
 
