@@ -4,7 +4,7 @@ Code accompanying the manuscript
 
 > Dursun B, Çetinkaya A, Aykut E, Ülker Dursun S. *Benchmarking statistical, machine learning, deep learning, fuzzy and foundation models for leakage-free hydropower potential forecasting and climate-driven projections: Evidence from Türkiye.* (manuscript submitted for publication).
 
-Archived version: a Zenodo DOI will be added with the final release.
+Archived version (v1.2.0): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25695901.svg)](https://doi.org/10.5281/zenodo.25695901)
 
 ## Contents
 
