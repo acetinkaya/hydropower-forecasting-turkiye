@@ -23,6 +23,13 @@ date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/acetinkaya/hydropower-forecasting-turkiye"
 doi: "10.5281/zenodo.25678585"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25678585"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25685684"
+    description: "Version 1.1.0"
 keywords:
   - hydropower
   - time-series forecasting
