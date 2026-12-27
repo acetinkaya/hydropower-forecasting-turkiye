@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the article and this software."
+message: "If you use this code, please cite the article and this software archive."
 title: "Leakage-free hydropower potential forecasting and CMIP6 projections for Türkiye"
 authors:
   - family-names: "Dursun"
@@ -22,6 +22,7 @@ version: "1.2.0"
 date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/acetinkaya/hydropower-forecasting-turkiye"
+doi: "10.5281/zenodo.25695901"
 keywords:
   - hydropower
   - time-series forecasting
