@@ -2,11 +2,30 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the article and this software archive."
 title: "Leakage-free hydropower potential forecasting and CMIP6 projections for Türkiye"
 authors:
+  - family-names: "Dursun"
+    given-names: "Bahtiyar"
+    affiliation: "Edunetsoft Educational Technology and Software Co., Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0003-2213-3317"
   - family-names: "Çetinkaya"
     given-names: "Ali"
-    # orcid: "https://orcid.org/0000-0003-4535-3953"
-version: "1.0.0"
+    affiliation: "Edunetsoft Educational Technology and Software Co., Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0003-4535-3953"
+  - family-names: "Aykut"
+    given-names: "Ercan"
+    affiliation: "Department of Electrical and Electronics Engineering, Istanbul Gelisim University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0001-8639-8408"
+  - family-names: "Ülker Dursun"
+    given-names: "Sibel"
+    affiliation: "Department of Physics, Sentez VIP High School, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0002-8177-8214"
+version: "1.1.0"
 date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/acetinkaya/hydropower-forecasting-turkiye"
-# doi: "10.5281/zenodo.25678585"   # fill in after the first Zenodo release
+doi: "10.5281/zenodo.25678585"
+keywords:
+  - hydropower
+  - time-series forecasting
+  - machine learning
+  - CMIP6
+  - Türkiye
