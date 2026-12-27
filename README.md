@@ -2,7 +2,7 @@
 
 Code accompanying the manuscript
 
-> Çetinkaya A, et al. *Benchmarking statistical, machine learning, deep learning, fuzzy and foundation models for leakage-free hydropower potential forecasting and climate-driven projections: Evidence from Türkiye.* (submitted to *Renewable Energy*).
+> Çetinkaya A, et al. *Benchmarking statistical, machine learning, deep learning, fuzzy and foundation models for leakage-free hydropower potential forecasting and climate-driven projections: Evidence from Türkiye.*.
 
 Archived version: https://doi.org/10.5281/zenodo.XXXXXXX  <!-- replace after the first Zenodo release -->
 
