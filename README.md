@@ -4,19 +4,19 @@ Code accompanying the manuscript
 
 > Dursun B, Çetinkaya A, Aykut E, Ülker Dursun S. *Benchmarking statistical, machine learning, deep learning, fuzzy and foundation models for leakage-free hydropower potential forecasting and climate-driven projections: Evidence from Türkiye.* (manuscript submitted for publication).
 
-Archived version (all versions): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678585.svg)](https://doi.org/10.5281/zenodo.25678585)
+Archived version: a Zenodo DOI will be added with the final release.
 
 ## Contents
 
 | Path | Description |
 |---|---|
-| `notebooks/hydropower_forecasting_turkiye_v3_sonuc.ipynb` | Single Google Colab notebook in three parts: (1) EPİAŞ real-time generation (2016-01 – 2026-11) and ERA5-Land monthly data, national monthly dataset, capacity factor from official TEİAŞ capacity and validation against TEİAŞ monthly reports; (2) leakage-free walk-forward benchmark of 25 models (statistical, ML, DL, Chronos-Bolt, TSK-ANFIS, VMD hybrids, median ensemble) for h = 1, 3, 6, 12, Diebold–Mariano and Friedman–Nemenyi tests, causal vs. leaky VMD experiment, SHAP and ablation; (3) bias-corrected CMIP6 projections to 2100 (6 GCMs, SSP2-4.5 and SSP5-8.5) with uncertainty partition. |
+| `notebooks/hydropower_forecasting_turkiye.ipynb` | Single Google Colab notebook in three parts: (1) EPİAŞ real-time generation (2016-01 – 2026-11) and ERA5-Land monthly data, national monthly dataset, capacity factor from official TEİAŞ capacity and validation against TEİAŞ monthly reports; (2) leakage-free walk-forward benchmark of 25 models (statistical, ML, DL, Chronos-Bolt, TSK-ANFIS, VMD hybrids, median ensemble) for h = 1, 3, 6, 12, Diebold–Mariano and Friedman–Nemenyi tests, monthly climatology as an additional reference, causal vs. leaky VMD experiment, SHAP and ablation; (3) bias-corrected CMIP6 projections to 2100 (6 GCMs, SSP2-4.5 and SSP5-8.5) with uncertainty partition. |
 | `data/installed_capacity_hydro_teias.csv` | Year-end installed capacity of dam-type and run-of-river hydropower plants (TEİAŞ) and the annual effective capacity used in the capacity factor. 2026 = 2025 year-end value (assumption). |
 | `figures_scripts/` | Scripts that redraw the English 300-dpi manuscript figures from the tabulated results. |
 
 ## How to run
 
-1. Open the notebook in Google Colab (Python 3.13) with a GPU runtime (needed for Part 2; NVIDIA L4 was used). Parts 1 and 3 also run on CPU.
+1. Open the notebook in Google Colab (Python 3.13) with a GPU runtime (needed for Part 2). Parts 1–2 were computed on an NVIDIA L4 (12 vCPUs, 56.9 GB RAM) and Part 3 on an NVIDIA T4 (8 vCPUs, 54.8 GB RAM); the archived notebook was executed end to end on an NVIDIA L4, loading cached results from Drive. Parts 1 and 3 also run on CPU.
 2. Create the folder `MyDrive/SuAnalizi/` in Google Drive and copy `data/installed_capacity_hydro_teias.csv` there as `kurulu_guc_hes.csv`. For the optional validation step, place the TEİAŞ monthly *Elektrik Üretim-Tüketim Raporu* `.xlsx` files in `MyDrive/SuAnalizi/teias/`.
 3. Credentials are never stored in the notebook; they are requested with `getpass` only when a download is needed:
    - EPİAŞ Transparency Platform account (https://seffaflik.epias.com.tr),
@@ -37,6 +37,12 @@ The notebook downloads data from the original providers; raw data are not redist
 
 Contains modified Copernicus Climate Change Service information (2026).
 
+## Version history
+
+- **1.2.0** – BiLSTM read-out corrected (the backward state is now taken after the whole input window; the first run used the backward output at the last time step, which had seen one month only); BiLSTM and the median ensemble re-run, earlier forecasts kept in `out/oturum2/tahminler_bilstm_v1/` on Drive; Diebold–Mariano long-run variance falls back to Bartlett weights when the rectangular estimate is not positive; new section 2.12b with a monthly climatology reference, DM tests against it, Friedman–Nemenyi with the 24 target months as blocks, and MAE/MAPE/KGE tables.
+- **1.1.0** – leakage experiment re-run with identical training samples for causal and leaky VMD hybrids; complete author metadata; the three session notebooks merged into one.
+- **1.0.0** – first archived version.
+
 ## License
 
-Code: MIT License (see `LICENSE`). Please cite the article and the Zenodo archive (see `CITATION.cff`).
+Code: MIT License (see `LICENSE`). Please cite the article and this repository (see `CITATION.cff`).
