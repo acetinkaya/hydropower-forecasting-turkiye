@@ -12,7 +12,8 @@ Archived on Zenodo (all versions): [![DOI](https://zenodo.org/badge/DOI/10.5281/
 |---|---|
 | `notebooks/hydropower_forecasting_turkiye.ipynb` | Single Google Colab notebook in three parts: (1) EPİAŞ real-time generation (2016-01 – 2026-11) and ERA5-Land monthly data, national monthly dataset, capacity factor from official TEİAŞ capacity and validation against TEİAŞ monthly reports; (2) leakage-free walk-forward benchmark of 25 models (statistical, ML, DL, Chronos-Bolt, TSK-ANFIS, VMD hybrids, median ensemble) for h = 1, 3, 6, 12, Diebold–Mariano and Friedman–Nemenyi tests, monthly climatology as an additional reference, causal vs. leaky VMD experiment, SHAP and ablation; (3) bias-corrected CMIP6 projections to 2100 (6 GCMs, SSP2-4.5 and SSP5-8.5) with uncertainty partition. |
 | `data/installed_capacity_hydro_teias.csv` | Year-end installed capacity of dam-type and run-of-river hydropower plants (TEİAŞ) and the annual effective capacity used in the capacity factor. 2026 = 2025 year-end value (assumption). |
-| `analysis/capacity_sensitivity.py` | Sensitivity of the capacity-factor results to the capacity normalisation (previous year-end instead of the annual mean) and trend test of the annual capacity factor. Needs `turkiye_hes_aylik.csv`, written by Part 1 of the notebook. |
+| `analysis/capacity_sensitivity.py` | Sensitivity of the capacity-factor results to the capacity normalisation (previous year-end instead of the annual mean) for 15 statistical, machine-learning and VMD-LightGBM models, with significance tests. Needs `turkiye_hes_aylik.csv`, written by Part 1 of the notebook. |
+| `results/` | Forecasts and metrics of the capacity sensitivity test (Table S5 of the supplementary material). |
 | `figures_scripts/` | Scripts that redraw the English 300-dpi manuscript figures from the tabulated results: `python make_figs_en.py [output folder]`, `python make_figs_o3.py [output folder]`. |
 
 ## How to run
@@ -40,6 +41,7 @@ Contains modified Copernicus Climate Change Service information (2026).
 
 ## Version history
 
+- **1.2.2** – capacity sensitivity test extended from three to 15 models, with its forecasts and metrics in `results/`; no benchmark result changed.
 - **1.2.1** – figure scripts updated to the results of version 1.2.0 and to the figure numbers of the manuscript; `analysis/capacity_sensitivity.py` added; hardware record of the leaky VMD hybrids corrected (NVIDIA T4).
 - **1.2.0** – BiLSTM read-out corrected (the backward state is now taken after the whole input window; the first run used the backward output at the last time step, which had seen one month only); BiLSTM and the median ensemble re-run, earlier forecasts kept in `out/oturum2/tahminler_bilstm_v1/` on Drive; Diebold–Mariano long-run variance falls back to Bartlett weights when the rectangular estimate is not positive; new section 2.12b with a monthly climatology reference, DM tests against it, Friedman–Nemenyi with the 24 target months as blocks, and MAE/MAPE/KGE tables.
 - **1.1.0** – leakage experiment re-run with identical training samples for causal and leaky VMD hybrids; complete author metadata; the three session notebooks merged into one.

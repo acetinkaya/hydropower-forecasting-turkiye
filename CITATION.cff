@@ -18,8 +18,8 @@ authors:
     given-names: "Sibel"
     affiliation: "Department of Physics, Sentez VIP High School, Istanbul, Türkiye"
     orcid: "https://orcid.org/0000-0002-8177-8214"
-version: "1.2.1"
-date-released: "2026-12-27"
+version: "1.2.2"
+date-released: "2026-12-28"
 license: MIT
 doi: "10.5281/zenodo.25678585"
 repository-code: "https://github.com/acetinkaya/hydropower-forecasting-turkiye"
