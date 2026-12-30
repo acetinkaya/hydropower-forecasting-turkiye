@@ -1,4 +1,4 @@
-# Leakage-free hydropower potential forecasting and CMIP6 projections for Türkiye
+# Leakage-Controlled Benchmarking of 25 Models for Hydropower Forecasting and Climate Projections in Türkiye
 
 Code accompanying the manuscript
 
